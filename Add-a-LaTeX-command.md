@@ -5,9 +5,9 @@ This page explains you how to extend Mathex with more LaTeX command
 - [MCommand](https://github.com/juliendelplanque/mathex/wiki/Add-a-LaTeX-command#mcommand)
 - [MEnvironment](https://github.com/juliendelplanque/mathex/wiki/Add-a-LaTeX-command#menvironment)
 - [MBinaryOperator](https://github.com/juliendelplanque/mathex/wiki/Add-a-LaTeX-command#mbinaryoperator)
-- [MBinaryOperatorCommand](https://github.com/juliendelplanque/mathex/wiki/Add-a-LaTeX-command#binaryoperatorcommand)
-- [MSpecialBinaryOperator](https://github.com/juliendelplanque/mathex/wiki/Add-a-LaTeX-command#mobjectspecialbinaryoperator)
-- [MDelimiters](https://github.com/juliendelplanque/mathex/wiki/Add-a-LaTeX-command#mobjectdelimiters)
+- [MBinaryOperatorCommand](https://github.com/juliendelplanque/mathex/wiki/Add-a-LaTeX-command#mbinaryoperatorcommand)
+- [MSpecialBinaryOperator](https://github.com/juliendelplanque/mathex/wiki/Add-a-LaTeX-command#mspecialbinaryoperator)
+- [MDelimiters](https://github.com/juliendelplanque/mathex/wiki/Add-a-LaTeX-command#mdelimiters)
 
 according to your needs, you will have to **choose the right object** from which will inherit your object.
 
