@@ -19,16 +19,16 @@ $c asMathex.
 'hello' asMathex.
 ~~~
 
-Once you got a Mathex object, you can call messages on him to create a formula. For example:
+Once you got a Mathex object, you can send messages to him to create a formula. For example:
 ~~~
 (1 asMathex + 2 asMathex) equal: 3 asMathex.
 (($a power: 2) + ($b power: 2)) equal: (c power: 2).
 ~~~
-As you can see, for the second line I didn't convert integer into Mathex object. This expression works only because **you didn't call mathex messages directly on these integers**. If you create a formula that looks like this:
+As you can see, for the second line I didn't convert integer into Mathex object. This expression works only because **you didn't sent mathex messages directly to these integers**. If you create a formula that looks like this:
 ~~~
 $a power: (2 times: $x).
 ~~~
-You will get an exception because you called #times message on an integer and it does not understand this message. The right way to write this formula is:
+You will get an exception because you sent #times message to an integer and it does not understand this message. The right way to write this formula is:
 ~~~
 $a power: (2 asMathex times: $x).
 ~~~
@@ -37,10 +37,10 @@ You can get a list of available message to send to Mathex object by evaluating:
 ~~~
 Mathex allUsableSubclasses collect: #selector
 ~~~
-Which will return a collection containing symbols of the selectors you can use as message on a Mathex object.
+Which will returns a collection containing symbols of the selectors you can use as message on a Mathex object.
 
 ## Advanced uses
-Mathex allow you to add custom command by creating a new class ([see this page](https://github.com/juliendelplanque/mathex/wiki/Add-a-LaTeX-command)) or by using blocks if your new command is a composition of already existing Mathex objects.
+Mathex allows you to add custom commands by creating a new class ([see this page](https://github.com/juliendelplanque/mathex/wiki/Add-a-LaTeX-command)) or by using blocks if your new command is a composition of already existing Mathex objects.
 
 For example, if you want to create a message that, for a receiver x, generate the LaTeX code:
 ~~~
