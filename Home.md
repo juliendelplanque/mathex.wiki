@@ -5,10 +5,10 @@ You will find here some documentation on the use of the Mathex package(s).
 ## Introduction
 Mathex is useful to write LaTeX mathematical formula easily and in a more readable language (Smalltalk).
 
-Mathex is built on top of [Pharo](http://pharo.org/) wich is a Smalltalk implementation. If you don't know Pharo or Smalltalk, please have a look at [Pharo's books](http://files.pharo.org/books/) to understand the syntax.
+Mathex is built on top of [Pharo](http://pharo.org/) which is a Smalltalk implementation. If you don't know Pharo or [Smalltalk](https://en.wikipedia.org/wiki/Smalltalk), please have a look at [Pharo's books](http://files.pharo.org/books/) to understand the syntax.
 
 ## Basic uses
-Mathex defines some objects to represents Smalltalk basic objects as LaTeX code. You can find those in Mathex package in MathexObjects tag.
+Mathex defines some objects to represent Smalltalk basic objects as LaTeX code. You can find those in Mathex package in MathexObjects tag.
 
 This allows you to convert numbers, character and strings as Mathex objects using #asMathex message on them:
 ~~~
@@ -28,12 +28,12 @@ As you can see, for the second line I didn't convert integer into Mathex object.
 ~~~
 $a power: (2 times: $x).
 ~~~
-You will get an exception because you sent #times message to an integer and it does not understand this message. The right way to write this formula is:
+You will get an exception because you sent #times: message to an integer and it does not understand it. The right way to write this formula is:
 ~~~
 $a power: (2 asMathex times: $x).
 ~~~
 
-You can get a list of available message to send to Mathex object by evaluating:
+You can get a list of available messages sendable to Mathex object by evaluating:
 ~~~
 Mathex allUsableSubclasses collect: #selector
 ~~~
@@ -49,7 +49,7 @@ x^{\lambda^{\gamma}}
 You would execute the following code that will register your new command action and its selector:
 ~~~
 Mathex
-	register: [ :x | (x power: (Alpha power: Gamma)) ]
+	register: [ :x | (x power: (#alpha asMathex power: #gamma asMathex)) ]
 	asCommandNamed: #powerLambdaGamma.
 ~~~
 And now you can use #powerLambdaGamma on any Mathex object:
